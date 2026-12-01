@@ -109,6 +109,12 @@ in the Content-Security-Policy tag has to be recomputed or the slideshow will no
   .ticks button.on::after{background:var(--ink)}
   .count{font-variant-numeric:tabular-nums}
 
+  /* completely custom */
+  .custom{border-top:1px solid var(--line);padding:clamp(80px,12vw,160px) 0}
+  .custom h2{font-size:clamp(38px,6.6vw,84px);letter-spacing:-.05em;line-height:1;max-width:12em;margin:18px 0 28px}
+  .custom h2 em{font-style:normal;color:var(--muted)}
+  .custom p.say{font-size:clamp(18px,1.7vw,21px);color:var(--muted);max-width:32em;margin-bottom:30px}
+
   /* price: the one ink band */
   .deal{background:var(--ink);color:#fff;padding:clamp(80px,12vw,150px) 0}
   .deal .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,96px);align-items:start}
@@ -232,6 +238,13 @@ in the Content-Security-Policy tag has to be recomputed or the slideshow will no
   </div></div>
 </section>
 
+<section class="custom" id="custom"><div class="wrap">
+  <p class="label rv">Completely custom</p>
+  <h2 class="rv d1">Seen a website you love? <em>Send me the link.</em></h2>
+  <p class="say rv d2">Any style, any idea. If you can picture it or point to one you like, I can build that look and feel for your business. Nothing I make starts from a template, so there is no limit on what yours can be.</p>
+  <a class="btn rv d3" href="mailto:ethan@boazcore.com?subject=Website%20for%20my%20business">Get my free draft</a>
+</div></section>
+
 <section class="deal" id="price"><div class="wrap grid">
   <div class="rv">
     <h2>$997</h2>
@@ -264,7 +277,7 @@ in the Content-Security-Policy tag has to be recomputed or the slideshow will no
   <h2 class="rv">How it works</h2>
   <ol>
     <li class="rv"><h3>We talk</h3><p>Fifteen minutes about your business, who you want calling, and what you'd like the site to do.</p></li>
-    <li class="rv d1"><h3>You send what you have</h3><p>Photos off your phone, your logo, your services. I write and organize the rest.</p></li>
+    <li class="rv d1"><h3>You send what you have</h3><p>Photos off your phone, your logo, your services, and any website you like the look of. I write and organize the rest.</p></li>
     <li class="rv d2"><h3>You see a free draft</h3><p>A private link within 7 business days, at no cost. If it is not for you, you owe nothing.</p></li>
     <li class="rv d3"><h3>It goes live</h3><p>Want it? You send one list of changes, pay the $997, and it launches on your own domain, in your name.</p></li>
   </ol>
