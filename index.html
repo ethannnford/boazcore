@@ -182,6 +182,9 @@ Product facts follow boaz-app/lib/support-kb.ts. Update both together.
   .addon{border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:22px 24px}
   .addon .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-weight:600;font-size:18px;letter-spacing:-.015em}
   .addon p{color:var(--dim);font-size:15.5px;margin-top:8px}
+  .addon .tiers{list-style:none;margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.14)}
+  .addon .tiers li{display:flex;justify-content:space-between;gap:16px;font-size:15.5px;padding:4px 0;border-bottom:0}
+  .addon .tiers li span:last-child{font-weight:600;white-space:nowrap}
 
   /* founder */
   .about{background:var(--soft);padding:clamp(80px,11vw,140px) 0}
@@ -393,7 +396,7 @@ Product facts follow boaz-app/lib/support-kb.ts. Update both together.
   <div class="rv">
     <h2>$199.99<small data-es="/mes">/mo</small></h2>
     <p class="flat" data-es="Un plan. Todo incluido.">One plan. Everything included.</p>
-    <p class="p" data-es="14 días gratis, sin costo de instalación, cancela cuando quieras. O paga por año: $1,920, que sale a $160 al mes.">Free for 14 days, no setup fee, cancel anytime. Or pay yearly: $1,920, which works out to $160 a month.</p>
+    <p class="p" data-es="14 días gratis, sin costo de instalación, cancela cuando quieras. O paga por año y ahorra 15%: $2,040, que sale a $170 al mes.">Free for 14 days, no setup fee, cancel anytime. Or pay yearly and save 15%: $2,040, which works out to $170 a month.</p>
     <a class="btn inv" href="https://app.boazcore.com/signup" data-es="Empieza gratis">Start free</a>
   </div>
   <div class="rv d1">
@@ -406,8 +409,13 @@ Product facts follow boaz-app/lib/support-kb.ts. Update both together.
       <li data-es="Tu precio queda fijo desde el día que entras">Your price is locked the day you join</li>
     </ul>
     <div class="addon">
-      <div class="top"><span data-es="Complemento: Estimador de Planos">Add-on: Plan Estimator</span><span data-es="$200/mes">$200/mo</span></div>
+      <div class="top"><span data-es="Complemento: Estimador de Planos">Add-on: Plan Estimator</span><span data-es="desde $59/mes">from $59/mo</span></div>
       <p data-es="Sube un juego completo de planos y recibe un borrador de cuantificación, cuarto por cuarto, con precio según tus tarifas. Trátalo como borrador y verifícalo antes de cotizar.">Upload a full plan set and get a draft takeoff, room by room, priced from your rates. Treat it as a draft and check it before you bid.</p>
+      <ul class="tiers">
+        <li><span data-es="Plans 5: 5 juegos de planos al mes">Plans 5: 5 plan runs a month</span><span data-es="$59/mes">$59/mo</span></li>
+        <li><span data-es="Plans Unlimited: todos los juegos que cotices">Plans Unlimited: every set you bid</span><span data-es="$123/mes">$123/mo</span></li>
+      </ul>
+      <p data-es="Paga por año y ahorras más: Boaz + Plans 5 por $2,580 al año (17% menos), Boaz + Plans Unlimited por $3,096 al año (20% menos).">Pay yearly and save more: Boaz + Plans 5 for $2,580 a year (17% off), Boaz + Plans Unlimited for $3,096 a year (20% off).</p>
     </div>
   </div>
 </div></section>
